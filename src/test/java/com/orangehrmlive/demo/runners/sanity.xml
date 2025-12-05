@@ -1,0 +1,17 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="testsuit" verbose="1">
+    <groups>
+        <run>
+            <include name="sanity"></include>
+        </run>
+    </groups>
+    <listeners>
+        <listener class-name="com.orangehrmlive.demo.customlisteners.CustomListeners"></listener>
+    </listeners>
+    <test name="Login Test">
+        <classes>
+            <class name="com.orangehrmlive.demo.testsuite.LoginTest"></class>
+            <class name="com.orangehrmlive.demo.testsuite.UserTest"></class>
+        </classes>
+    </test>
+</suite>
